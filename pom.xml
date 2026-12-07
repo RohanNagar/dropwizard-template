@@ -58,7 +58,7 @@
 
     <!-- Dependency versions -->
     <commons-validator.version>1.11.0</commons-validator.version>
-    <dagger.version>2.60.1</dagger.version>
+    <dagger.version>2.61</dagger.version>
     <dropwizard.version>5.0.2</dropwizard.version>
     <guava.version>33.8.0-jre</guava.version>
     <jackson.api.version>2.23.0</jackson.api.version>
